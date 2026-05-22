@@ -1,0 +1,312 @@
+/* --- RESET & FONTS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary-color: #d4a373; /* Cokelat Keemasan / Warna Roti Matang */
+    --secondary-color: #ffb5a7; /* Pink Pastel Lembut */
+    --bg-light: #fcd5ce; /* Soft Pink / Cream Base */
+    --dark-color: #4a3728; /* Cokelat Tua untuk Teks Kontras */
+    --light-color: #ffffff; /* Putih Bersih */
+    --accent-color: #fca311; /* Kuning Madu */
+}
+
+body {
+    background-color: #fffafb; /* Putih dengan sentuhan hangat */
+    color: var(--dark-color);
+    line-height: 1.6;
+}
+
+/* --- NAVIGASI --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: var(--light-color);
+    box-shadow: 0 4px 15px rgba(212, 163, 115, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+.logo span {
+    color: var(--secondary-color);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--light-color);
+    padding: 0 20px;
+    /* Properti background dipindahkan ke HTML inline untuk fleksibilitas gambar */
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5); /* Bayangan dipertebal agar teks kontras */
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 35px;
+    font-weight: 300;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: var(--secondary-color);
+    color: var(--light-color);
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 181, 167, 0.4);
+}
+
+.btn:hover {
+    background-color: #fca3a3;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 181, 167, 0.6);
+}
+
+/* --- UTILITY SECTIONS --- */
+section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 45px;
+    color: var(--dark-color);
+}
+
+section h2::after {
+    content: '🌸'; /* Ikon bunga estetik kecil sebagai pemisah */
+    display: block;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* --- ABOUT SECTION --- */
+.about {
+    background-color: var(--light-color);
+}
+
+.about-container {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 19px;
+    color: #5c4d42;
+}
+
+/* --- MENU SECTION --- */
+.menu {
+    background-color: #fff1f0; /* Latar belakang pinkish pastel sangat pudar */
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.menu-card {
+    background-color: var(--light-color);
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(212, 163, 115, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #fae1dd;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(255, 181, 167, 0.3);
+}
+
+.menu-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: var(--dark-color);
+}
+
+.menu-card p {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 22px;
+}
+
+/* --- TESTIMONIALS SECTION --- */
+.testimonials {
+    background-color: var(--light-color);
+}
+
+.testi-container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.testi-card {
+    background-color: #fff5f4;
+    padding: 45px;
+    border-radius: 25px;
+    font-style: italic;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+    position: relative;
+}
+
+.testi-card::before {
+    content: "“";
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    color: var(--secondary-color);
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    opacity: 0.3;
+}
+
+.testi-card h4 {
+    margin-top: 20px;
+    font-style: normal;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* --- GALLERY SECTION --- */
+.gallery {
+    background-color: #fff1f0;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.gallery-item {
+    height: 280px;
+    color: var(--light-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 600;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6); /* Diperjelas agar tulisan kategori terbaca */
+    background-size: cover;
+    background-position: center;
+    transition: all 0.4s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+    filter: brightness(1.1);
+}
+
+/* --- CONTACT SECTION --- */
+.contact {
+    background-color: var(--light-color);
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #ebd3cf;
+    border-radius: 12px;
+    font-size: 16px;
+    background-color: #fffbfb;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+    background-color: var(--light-color);
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: var(--dark-color);
+    color: #f7ede2;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* --- RESPONSIVE LAYOUT --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    .nav-links li {
+        margin: 0 12px;
+    }
+    .hero-content h1 {
+        font-size: 38px;
+    }
+    section {
+        padding: 60px 5%;
+    }
+}
